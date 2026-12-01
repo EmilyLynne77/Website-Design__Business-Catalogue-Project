@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<!-- Recommendations -->
+
+<html lang="en">
+	<head>
+		<!-- page title -->
+		<title>Recommendations | Between the Lines</title>
+
+		<!-- meta tags -->
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<meta name="author" content="Emily Mills">
+		<meta name="description" content="Discover curated book recommendations from Between the Lines.">
+		<meta name="keywords" content="books, fiction, book recommendations, romance books">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<!-- link file to CSS files -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/themes.css">
+
+		<!-- link file to JS files -->
+		<script src="js/main.js"></script>
+		<script src="js/sounds.js" defer=""></script>
+		<script src="js/recommendations.js"></script>
+
+	</head>
+
+	<body data-theme="yellow">
+
+		<!-- site header -->
+		<header class="site-header">
+			<div class="header-inner">
+
+				<!-- logo -->
+				<a class="logo" href="index.html"><span>Between<br>The Lines</span></a>
+
+				<!-- navigation links -->
+				<nav class="main-nav" id="mainNav" aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a href="catalogue.html">Catalogue</a>
+					<a href="genres.html">Genres</a>
+					<a class="active" href="recommendations.html">Recommendations</a>
+					<a href="favourites.html">Favourites</a>
+					<a href="about.html">About</a>
+				</nav>
+
+				<!-- theme selector -->
+				<div class="theme-control">
+					<label for="themeSelect">Theme</label>
+					<select id="themeSelect">
+						<option value="yellow">Warm Yellow</option>
+						<option value="academia">Dark Academia</option>
+						<option value="green">Light Green</option>
+					</select>
+				</div>
+
+			</div>
+		</header>
+
+		<!-- main section -->
+		<main>
+
+			<!-- introduction -->
+			<section class="section paper-card">
+
+				<div class="page-intro">
+					<div>
+
+						<span class="tiny-note">look for something new</span>
+
+						<h1>Our <em>Recommendations.</em></h1>
+
+						<p class="section-intro">Not sure what to read next? Explore some reading lists and find your next favourite book.</p>
+
+						<a class="button back-button" href="helpWiki/wikiBooks.html">How to Understand the Recommendations</a>
+
+					</div>
+				</div>
+
+			</section>
+
+			<!-- highly rated books -->
+			<section class="section paper-card">
+
+				<div class="section-heading">
+					<div>
+						<span class="tiny-note">popular favourites</span>
+						<h2>Highly Rated</h2>
+					</div>
+
+					<a class="underlined-link" href="highestRated.html">View all</a>
+				</div>
+
+				<p class="section-intro">Books with StoryGraph ratings between 4.25 and 5 stars.</p>
+
+				<!-- highly rated books loaded from books.json file -->
+				<div class="book-grid" id="fiveStarGrid"></div>
+
+			</section>
+
+			<!-- recently published books -->
+			<section class="section paper-card">
+
+				<div class="section-heading">
+					<div>
+						<span class="tiny-note">fresh off the shelves</span>
+						<h2>Recently Published</h2>
+					</div>
+
+					<a class="underlined-link" href="recentlyPublished.html">View all</a>
+				</div>
+
+				<p class="section-intro">Discover some of the newest books in the catalogue.</p>
+
+				<!-- recently published books loaded from books.json file -->
+				<div class="book-grid" id="recentBooksGrid"></div>
+
+			</section>
+
+			<!-- hidden gem books -->
+			<section class="section paper-card">
+
+				<div class="section-heading">
+					<div>
+						<span class="tiny-note">under the radar</span>
+						<h2>Hidden Gems</h2>
+					</div>
+
+					<a class="underlined-link" href="hiddenGems.html">View all</a>
+				</div>
+
+				<p class="section-intro">Books that deserve a little more love.</p>
+
+				<!-- hidden gem books loaded from books.json file -->
+				<div class="book-grid" id="hiddenGemGrid"></div>
+
+			</section>
+
+		</main>
+
+		<!-- site footer -->
+		<footer class="footer">
+			<div class="footer-inner">
+
+				<p class="footer-quote handwritten">"One more chapter..."</p>
+
+				<!-- footer links -->
+				<nav class="footer-links">
+					<a href="about.html">About</a>
+					<a href="helpWiki/wikiHelp.html">Help</a>
+					<a href="contact.html">Contact</a>
+				</nav>
+
+				<p class="copyright">&copy; 2026 Between the Lines</p>
+
+			</div>
+		</footer>
+
+	</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<!-- Home -->
+
+<html lang="en">
+	<head>
+		<!-- page title -->
+		<title>Between the Lines | Home</title>
+
+		<!-- meta tags -->
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<meta name="author" content="Emily Mills">
+		<meta name="description" content="Between the Lines is a scrapbook inspired book catalogue for discovering new fiction">
+		<meta name="keywords" content="books, fiction, romance books, book recommendations, book catalogue">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<!-- link file to CSS files -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/themes.css">
+
+		<!-- link file to JS files -->
+		<script src="js/main.js" defer></script>
+		<script src="js/api_quotes.js" defer></script>
+		<script src="js/api_words.js" defer></script>
+		<script src="js/sounds.js" defer></script>
+		<script src="js/recommendations.js" defer></script>
+		<script src="js/favourites.js" defer></script>
+
+	</head>
+
+	<body data-theme="yellow">
+
+		<!-- site header -->
+		<header class="site-header">
+			<div class="header-inner">
+
+				<!-- logo -->
+				<a class="logo" href="index.html"><span>Between<br>The Lines</span></a>
+
+				<!-- navigation links -->
+				<nav class="main-nav" id="mainNav" aria-label="Main navigation">
+					<a class="active" href="index.html">Home</a>
+					<a href="catalogue.html">Catalogue</a>
+					<a href="genres.html">Genres</a>
+					<a href="recommendations.html">Recommendations</a>
+					<a href="favourites.html">Favourites</a>
+					<a href="about.html">About</a>
+				</nav>
+
+				<!-- theme selector -->
+				<div class="theme-control">
+					<label for="themeSelect">Theme</label>
+					<select id="themeSelect">
+						<option value="yellow">Warm Yellow</option>
+						<option value="academia">Dark Academia</option>
+						<option value="green">Light Green</option>
+					</select>
+				</div>
+
+			</div>
+		</header>
+
+		<!-- main section -->
+		<main>
+
+			<!-- welcome section -->
+			<section class="top scrapbook-section">
+
+				<div class="top-note paper-card">
+					<span class="tiny-note">a corner for everyone</span>
+
+					<h1>Read freely.<br><span>Feel at home.</span></h1>
+
+					<div class="divider-line"></div>
+
+					<p>Discover your next favourite read at Between the Lines.</p>
+
+					<a class="button" href="catalogue.html">Browse the catalogue</a>
+				</div>
+
+				<!-- featured books section -->
+				<div class="top-middle-outline paper-card">
+
+					<div class="top-middle">
+						<div class="top-middle-caption">stories to explore</div>
+
+						<div class="stacked-books" aria-hidden="true">
+							<div class="book book-one">READ WIDELY</div>
+							<div class="book book-two">LOVE KINDLY</div>
+							<div class="book book-three">STAY CURIOUS</div>
+						</div>
+
+						<a href="recommendations.html" class="inverse-button">Find Recommendations</a>
+					</div>
+				</div>
+
+				<!-- sticky note -->
+				<div class="side-sticky-note paper-card">
+					<p>Life is too short for books that don't make your heart feel something.</p>
+				</div>
+
+			</section>
+
+			<!-- word of the day API -->
+			<section class="section word-section paper-card">
+				<div class="section-heading">
+					<div>
+						<span class="tiny-note">a little something to learn</span>
+						<h2>Word of the Day</h2>
+					</div>
+				</div>
+
+				<!-- word loaded from API -->
+				<div id="wordOfTheDay">
+					<p>Finding today's word...</p>
+				</div>
+			</section>
+
+			<!-- genre section -->
+			<section class="section genre-section">
+				<div class="genre-note paper-card">
+					<div class="section-heading">
+						<div>
+							<span class="tiny-note">find your feeling</span>
+							<h2>Explore by Genre</h2>
+						</div>
+					</div>
+
+					<!-- genre links -->
+					<div class="genre-list">
+						<a href="contemporary.html" class="genre-label label-pink"> Contemporary</a>
+						<a href="fantasy.html" class="genre-label label-green">Fantasy</a>
+						<a href="historical.html" class="genre-label label-yellow">Historical</a>
+						<a href="sports.html" class="genre-label label-purple">Sports</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- random book quotes API -->
+			<section class="section quote-section paper-card">
+				<div class="section-heading">
+					<div>
+						<span class="tiny-note">a little inspiration</span>
+						<h2>A Quote Between the Pages</h2>
+					</div>
+				</div>
+
+				<!-- quote loaded from API -->
+				<div id="bookQuote">
+					<p>Finding a little inspiration...</p>
+				</div>
+
+				<p id="quoteAttribution" class="handwritten"></p>
+
+				<br>
+
+				<button id="newQuoteButton" class="button" type="button">Refresh Quote</button>
+			</section>
+
+			<!-- personal favourites -->
+			<section class="section favourites-section paper-card section">
+				<div class="section-heading">
+					<div>
+						<span class="tiny-note">the ones we keep thinking about</span>
+						<h2>Personal Favourites</h2>
+					</div>
+
+					<a class="underlined-link" href="favourites.html">View all</a>
+				</div>
+
+				<p class="section-intro">A little collection of stories that earned a special place on my shelves.</p>
+
+				<!-- favourite books loaded from books.json file -->
+				<div class="book-grid" id="bookGrid"></div>
+
+			</section>
+
+		</main>
+
+		<!-- site footer -->
+		<footer class="footer">
+			<div class="footer-inner">
+
+				<p class="footer-quote handwritten">"just one more chapter..."</p>
+
+				<!-- footer links -->
+				<div class="footer-links">
+					<a href="about.html">About</a>
+					<a href="helpWiki/wikiHelp.html">Help</a>
+					<a href="contact.html">Contact</a>
+				</div>
+
+				<p class="copyright">&copy; 2026 Between the Lines</p>
+
+			</div>
+		</footer>
+
+	</body>
+</html>

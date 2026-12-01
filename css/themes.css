@@ -1,0 +1,80 @@
+/* theme style sheet for final project -- Between the Lines */
+
+:root,
+body[data-theme="yellow"] {
+    --page-bg: #f6eedf;
+    --paper-card: #fffaf0;
+    --paper-edge: #d9c7aa;
+    --paper-line: rgba(155, 128, 93, .15);
+    --header-bg: #efe3ce;
+    --section-bg: #efe6d6;
+    --text-color: #443329;
+    --logo-color: #443329; 
+    --muted-text: #867365;
+    --link-color: #61775d;
+    --accent-colour: #64785c;
+    --accent-pink: #c87983;
+    --highlight: #efc1c5;
+    --button-bg: #c87983;
+    --button-text: #fffaf0;
+    --border-color: #d5c2a6;
+    --sticky-pink: #f0c5c7;
+    --sticky-green: #c7d1b2;
+    --sticky-yellow: #f0d58e;
+    --sticky-purple: #d6c8e5;
+    --footer-bg: #748269;
+    --footer-text: #fff8e9;
+    --hand-font: "Comic Sans MS", "Segoe Print", cursive;
+}
+
+body[data-theme="academia"] {
+    --page-bg: #29201f;
+    --paper-card: #e7d7c5;
+    --paper-edge: #99785f;
+    --paper-line: rgba(112, 70, 57, .20);
+    --header-bg: #3b2928;
+    --section-bg: #cbb39b;
+    --text-color: #352522;
+    --logo-color: #e7d7c5;
+    --muted-text: #77594d;
+    --link-color: #873c42;
+    --accent-colour: #943f46;
+    --accent-pink: #bd777e;
+    --highlight: #c68b63;
+    --button-bg: #873c42;
+    --button-text: #f8e9d8;
+    --border-color: #a8896b;
+    --sticky-pink: #d29b9b;
+    --sticky-green: #a3a58b;
+    --sticky-yellow: #e0bf7f;
+    --sticky-purple: #b3a0b7;
+    --footer-bg: #493332;
+    --footer-text: #f4e3cf;
+	--hand-font: "Bradley Hand", "Segoe Print", cursive;
+}
+
+body[data-theme="green"] {
+    --page-bg: #e9eee5;
+    --paper-card: #fffdf5;
+    --paper-edge: #c5d0bd;
+    --paper-line: rgba(105, 133, 112, .16);
+    --header-bg: #d9e4d6;
+    --section-bg: #e1e9dc;
+    --text-color: #46564a;
+    --logo-color: #405647;
+    --muted-text: #7d8d7c;
+    --link-color: #657f83;
+    --accent-colour: #718b78;
+    --accent-pink: #c58f83;
+    --highlight: #e8d5b9;
+    --button-bg: #718b78;
+    --button-text: #fffdf5;
+    --border-color: #c5d0bd;
+    --sticky-pink: #ead0c4;
+    --sticky-green: #cbd9c4;
+    --sticky-yellow: #eee0b9;
+    --sticky-purple: #cbd9dc;
+    --footer-bg: #718579;
+    --footer-text: #fffdf5;
+    --hand-font: "Comic Sans MS", "Segoe Print", cursive;
+}

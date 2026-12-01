@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<!-- contact page -->
+
+<html lang="en">
+	<head>
+		<!-- page title -->
+		<title>Between the Lines | Contact</title>
+
+		<!-- meta tags -->
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<meta name="author" content="Emily Mills">
+		<meta name="description" content="Contact Between the Lines with questions, suggestions, or book recommendations.">
+		<meta name="keywords" content="contact, book recommendations, fiction, Between the Lines">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<!-- link file to CSS files -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/themes.css">
+
+		<!-- link file to JS files -->
+		<script src="js/main.js" defer></script>
+		<script src="js/contact.js" defer></script>
+		<script src="js/sounds.js" defer></script>
+
+	</head>
+
+	<body data-theme="yellow">
+
+		<!-- site header -->
+		<header class="site-header">
+			<div class="header-inner">
+
+				<!-- logo -->
+				<a class="logo" href="index.html"><span>Between<br>The Lines</span></a>
+
+				<!-- navigation links -->
+				<nav class="main-nav" id="mainNav" aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a href="catalogue.html">Catalogue</a>
+					<a href="genres.html">Genres</a>
+					<a href="recommendations.html">Recommendations</a>
+					<a href="favourites.html">Favourites</a>
+					<a href="about.html">About</a>
+				</nav>
+
+				<!-- theme selector -->
+				<div class="theme-control">
+					<label for="themeSelect">Theme</label>
+					<select id="themeSelect">
+						<option value="yellow">Warm Yellow</option>
+						<option value="academia">Dark Academia</option>
+						<option value="green">Light Green</option>
+					</select>
+				</div>
+
+			</div>
+		</header>
+
+		<!-- main section -->
+		<main>
+
+			<section class="section paper-card">
+
+				<!-- section intro -->
+				<div class="section-intro">
+
+					<span class="tiny-note">get in touch</span>
+
+					<h1>Let's <em>Talk.</em></h1>
+
+					<p class="section-intro">Have a book recommendation, question, or suggestion? We'd love to hear what you think about Between the Lines.</p>
+
+				</div>
+
+				<!-- contact form -->
+				<form id="contactForm" class="contact-form">
+
+					<!-- name -->
+					<div class="contact-form-group">
+						<label for="contactName">Name</label>
+						<input
+							type="text"
+							id="contactName"
+							name="name"
+							placeholder="Your name"
+							required>
+					</div>
+
+					<!-- email -->
+					<div class="contact-form-group">
+						<label for="contactEmail">Email</label>
+						<input
+							type="email"
+							id="contactEmail"
+							name="email"
+							placeholder="your@email.com"
+							required>
+					</div>
+
+					<!-- subject -->
+					<div class="contact-form-group">
+						<label for="contactSubject">Subject</label>
+						<select id="contactSubject" name="subject" required>
+							<option value="">Select a subject</option>
+							<option value="Book Recommendation">Recommendations</option>
+							<option value="Website Feedback">Site Feedback</option>
+							<option value="Question">General Question</option>
+							<option value="Other">Other</option>
+						</select>
+					</div>
+
+					<!-- message -->
+					<div class="contact-form-group">
+						<label for="contactMessage">Message</label>
+						<textarea
+							id="contactMessage"
+							name="message"
+							rows="6"
+							placeholder="Write your message here..."
+							required></textarea>
+					</div>
+
+					<!-- submit message -->
+					<button type="submit" class="button contact-submit">Send Message</button>
+
+					<!-- confirmation message -->
+					<p id="formMessage" class="form-message" hidden></p>
+
+				</form>
+
+			</section>
+
+		</main>
+
+		<!-- site footer -->
+		<footer class="footer">
+			<div class="footer-inner">
+
+				<p class="footer-quote handwritten">"just one more chapter..."</p>
+
+				<!-- footer links -->
+				<div class="footer-links">
+					<a href="about.html">About</a>
+					<a href="helpWiki/wikiHelp.html">Help</a>
+					<a href="contact.html">Contact</a>
+				</div>
+
+				<p class="copyright">&copy; 2026 Between the Lines</p>
+
+			</div>
+		</footer>
+
+	</body>
+</html>

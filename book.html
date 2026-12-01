@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<!-- book details -->
+
+<html lang="en">
+	<head>
+		<!-- page title -->
+		<title>Between the Lines | Book Details</title>
+
+		<!-- meta tags -->
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<meta name="author" content="Emily Mills">
+		<meta name="description" content="Discover more about the books in the Between the Lines catalogue.">
+		<meta name="keywords" content="books, fiction, book details, book catalogue">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<!-- link file to CSS files -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/themes.css">
+
+		<!-- link file to JS files -->
+		<script src="js/main.js" defer=""></script>
+		<script src="js/book.js" defer=""></script>
+		<script src="js/sounds.js" defer=""></script>
+
+	</head>
+
+	<body data-theme="yellow">
+
+		<!-- site header -->
+		<header class="site-header">
+			<div class="header-inner">
+
+				<!-- logo -->
+				<a class="logo" href="index.html">
+					<span>
+						Between<br>The Lines</span>
+				</a>
+
+				<!-- navigation links -->
+				<nav class="main-nav" id="mainNav" aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a href="catalogue.html">Catalogue</a>
+					<a href="genres.html">Genres</a>
+					<a href="recommendations.html">Recommendations</a>
+					<a href="favourites.html">Favourites</a>
+					<a href="about.html">About</a>
+				</nav>
+
+				<!-- theme selector -->
+				<div class="theme-control">
+					<label for="themeSelect">Theme</label>
+					<select id="themeSelect">
+						<option value="yellow">Warm Yellow</option>
+						<option value="academia">Dark Academia</option>
+						<option value="green">Light Green</option>
+					</select>
+				</div>
+
+			</div>
+		</header>
+
+		<!-- main section -->
+		<main>
+			<section class="section paper-card">
+
+				<!-- back button -->
+				<a class="button back-button" href="catalogue.html">Back to Catalogue</a>
+
+				<!-- books loaded using book.js -->
+				<div id="bookDetails">
+					<p>Loading book details...</p>
+				</div>
+
+				<!-- if book is not found display message -->
+				<p id="bookError" hidden="">This book could not be found.</p>
+
+				<!-- book details help page -->
+				<a class="button back-button" href="helpWiki/wikiBooks.html">How to Understand Book Details</a>
+
+			</section>
+
+		</main>
+
+		<!-- site footer -->
+		<footer class="footer">
+			<div class="footer-inner">
+
+				<p class="footer-quote handwritten">"just one more chapter..."</p>
+
+				<!-- footer links -->
+				<div class="footer-links">
+					<a href="about.html">About</a>
+					<a href="helpWiki/wikiHelp.html">Help</a>
+					<a href="contact.html">Contact</a>
+				</div>
+
+				<p class="copyright">&copy; 2026 Between the Lines</p>
+			</div>
+		</footer>
+
+	</body>
+</html>

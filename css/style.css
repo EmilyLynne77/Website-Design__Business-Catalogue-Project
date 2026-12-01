@@ -1,0 +1,698 @@
+/* main style sheet for final project -- Between the Lines */
+
+/* general styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--page-bg);
+    background-image:
+        linear-gradient(var(--paper-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--paper-line) 1px, transparent 1px);
+    background-size: 30px 30px;
+    color: var(--text-color);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.65;
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+a:hover {
+    opacity: 75%;
+}
+
+
+/* header and navigation styling*/
+.site-header {
+    top: 0;
+    background: var(--header-bg);
+    border-bottom: 2px dashed var(--border-color);
+}
+
+.header-inner {
+    width: min(1250px, 94%);
+    min-height: 105px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.logo {
+    align-items: center;
+    gap: 5px;
+    color: var(--logo-color);
+    font-family: var(--hand-font);
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.main-nav {
+    display: flex;
+    gap: 20px;
+    padding: 15px 19px;
+    background: var(--paper-card);
+    border: 1px solid var(--border-color);
+	color: var(--text-color);
+    font-family: var(--hand-font);
+    font-size: 18px;
+}
+
+.main-nav a:hover {
+    color: var(--accent-pink);
+}
+
+.main-nav a.active {
+    border-bottom: 3px solid var(--accent-pink);
+}
+
+/* theme selection */
+.theme-control {
+    width: fit-content;
+    text-align: right;
+}
+
+.theme-control label {
+    color: var(--logo-color);
+    font-size: 12px;
+}
+
+.theme-control select {
+    padding: 8px 8px;
+    font-size: 12px;
+}
+
+/* home page details */
+.top {
+    width: min(1250px, 94%);
+    min-height: 400px;
+    margin: 42px auto 32px;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr 0.5fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.paper-card {
+    position: relative;
+    background: var(--paper-card);
+    border: 1px solid var(--paper-edge);
+    box-shadow: 3px 6px 13px rgba(60, 42, 25, .09);
+}
+
+.top-note {
+    padding: 35px 32px;
+}
+
+.tiny-note {
+    display: block;
+    color: var(--accent-colour);
+    font-family: var(--hand-font);
+    font-size: 18px;
+}
+
+.top h1 {
+    margin-bottom: 13px;
+    font-size: 40px;
+    line-height: 1.1;
+}
+
+.top h1 span {
+    color: var(--accent-colour);
+}
+
+.top-note p {
+    max-width: 400px;
+    margin-bottom: 22px;
+}
+
+.divider-line {
+    width: 80%;
+    height: 5px;
+    margin: 14px 0 20px;
+    background: var(--accent-pink);
+}
+
+.top-middle-outline {
+    padding: 13px;
+}
+
+.top-middle {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    min-height: 320px;
+    padding: 24px;
+    background: var(--photo-bg-1);
+}
+
+.top-middle-caption {
+    position: absolute;
+    top: 19px;
+    color: var(--photo-text);
+    font-family: var(--hand-font);
+    font-size: 18px;
+}
+
+.stacked-books {
+    width: min(290px, 95%);
+    margin: 0 auto 13px;
+}
+
+.book {
+    padding: 13px;
+    color: var(--button-text);
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, .16);
+}
+
+.book-one {
+    background: #5d6e60;
+}
+
+.book-two {
+    margin-top: 3px;
+    background: #bd827e;
+}
+
+.book-three {
+    margin-top: 3px;
+    background: #3e5653;
+}
+
+.side-sticky-note {
+    align-self: center;
+    padding: 22px;
+    transform: rotate(2deg);
+    background: var(--sticky-pink);
+}
+
+.handwritten {
+    font-family: var(--hand-font);
+}
+
+/* buttons */
+.button {
+    padding: 10px 16px;
+    color: var(--button-text);
+    background: var(--button-bg);
+    border-radius: 5px 12px 4px 9px;
+    font-family: var(--hand-font);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.button:hover {
+    opacity: 75%;
+}
+
+.back-button {
+    margin-bottom: 30px;
+    padding: 6px 12px;
+    font-size: 15px;
+}
+
+.inverse-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 7px 14px;
+    color: var(--button-bg);
+    background: var(--photo-text);
+    border: 3px solid var(--button-bg);
+    border-radius: 5px 12px 4px 9px;
+    font-family: var(--hand-font);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.inverse-button:hover {
+    opacity: 75%;
+}
+
+/* General sections */
+.section {
+    width: min(1250px, 94%);
+    margin: 32px auto;
+    padding: 27px 32px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.section-intro {
+    max-width: 720px;
+    margin-bottom: 16px;
+}
+
+.underlined-link {
+    padding-bottom: 3px;
+    border-bottom: 2px solid var(--accent-pink);
+    font-family: var(--hand-font);
+    white-space: nowrap;
+}
+
+.underlined-link:hover {
+    text-decoration: underline;
+}
+
+.page-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 10px;
+}
+
+.page-intro h1 {
+    margin: 12px 0;
+    font-size: 48px;
+}
+
+/* book cards */
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+.book-card {
+    min-width: 0;
+}
+
+.book-card h3 {
+    margin-top: 13px;
+    font-size: 17px;
+}
+
+.book-card p {
+    color: var(--muted-text);
+    font-size: 14px;
+}
+
+/* word of the day */
+.word-card h3 {
+    margin-bottom: 5px;
+    color: var(--accent-colour);
+    font-size: 27px;
+}
+
+.word-part {
+    margin-bottom: 12px;
+    font-style: italic;
+}
+
+.word-description {
+    margin-bottom: 15px;
+}
+
+.word-example {
+    margin-top: 12px;
+    padding: 12px;
+    background: var(--section-bg);
+    border-left: 3px solid var(--accent-pink);
+}
+
+.word-date {
+    margin-top: 12px;
+    font-size: 13px;
+    opacity: 75%;
+}
+
+/* genre sections */
+.genre-section {
+    display: grid;
+    align-items: center;
+}
+
+.genre-note {
+    padding: 27px;
+}
+
+.genre-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.genre-label {
+    display: inline-block;
+    padding: 10px 19px;
+    color: var(--text-color);
+    border-radius: 4px 18px 6px 14px;
+    font-family: var(--hand-font);
+    font-size: 18px;
+    box-shadow: 1px 3px 5px rgba(0, 0, 0, .08);
+}
+
+.genre-label:hover {
+    opacity: 75%;
+}
+
+.label-pink {
+    background: var(--sticky-pink);
+}
+
+.label-green {
+    background: var(--sticky-green);
+}
+
+.label-yellow {
+    background: var(--sticky-yellow);
+}
+
+.label-purple {
+    background: var(--sticky-purple);
+}
+
+.genre-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.genre-card {
+    position: relative;
+    padding: 30px;
+}
+
+.genre-card p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+
+/* individual genre pages */
+.section-intro h1 {
+    margin: 15px 0;
+}
+
+.section-intro ol {
+    margin: 12px 0;
+    padding-left: 25px;
+}
+
+.section-intro ul {
+    margin: 12px 0;
+    padding-left: 25px;
+}
+
+.section-intro li {
+    margin-bottom: 8px;
+    padding-left: 5px;
+    line-height: 1.6;
+}
+
+.results-heading .book-count-note {
+    text-align: right;
+}
+
+/* search, filters, sorting, and forms */
+.catalogue-filtering {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    align-items: end;
+    gap: 16px;
+    margin-bottom: 45px;
+    padding: 24px;
+    background: var(--section-bg);
+    border: 1px solid var(--paper-edge);
+    border-radius: 8px;
+}
+
+.search-filter,
+.filter-control,
+.sort-filter,
+.contact-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.catalogue-filtering label,
+.contact-form-group label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.catalogue-filtering input,
+.catalogue-filtering select,
+.contact-form-group input,
+.contact-form-group select,
+.contact-form-group textarea {
+    font-size: 14px;
+    padding: 12px;
+    border: 1px solid var(--paper-edge);
+    border-radius: 5px;
+    background: var(--paper-card);
+    color: var(--text-color);
+}
+
+/* filtering results */
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.results-heading h2 {
+    margin-top: 8px;
+}
+
+.book-count-note {
+    padding: 10px 16px;
+    background: var(--section-bg);
+    border: 1px solid var(--paper-edge);
+    border-radius: 5px;
+    font-style: italic;
+}
+
+
+/* book grids on catalogue, genre, and recommendation pages */
+.section .book-grid,
+.genre-page .book-grid {
+    gap: 28px;
+}
+
+.section .book-card,
+.genre-page .book-card {
+    position: relative;
+    padding: 14px;
+    background: var(--paper-card);
+    border: 1px solid var(--paper-edge);
+    border-radius: 5px;
+}
+
+.section .book-card:hover,
+.genre-page .book-card:hover {
+    box-shadow: 4px 6px 12px rgba(0, 0, 0, .12);
+}
+
+.section .book-link,
+.genre-page .book-link {
+    display: block;
+    color: inherit;
+}
+
+.section .book-card img,
+.genre-page .book-card img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    margin-bottom: 14px;
+}
+
+.section .book-info,
+.genre-page .book-info {
+    min-width: 0;
+}
+
+.section .book-info h3,
+.genre-page .book-info h3 {
+    margin: 8px 0;
+    font-size: 17px;
+    overflow-wrap: break-word;
+}
+
+.section .book-info p,
+.genre-page .book-info p {
+    margin: 5px 0;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+#noBooksMessage {
+    padding: 30px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* individual book pages */
+.book-detail-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    align-items: start;
+    gap: 40px;
+}
+
+.book-detail-cover img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    border: 1px solid var(--paper-edge);
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, .15);
+}
+
+.book-detail-info h1 {
+    margin: 8px 0;
+}
+
+.book-author {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.book-favourite-status {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.book-details {
+    margin: 20px 0;
+}
+
+.book-synopsis,
+.book-tags-section,
+.book-formats-section {
+    margin-top: 25px;
+}
+
+.book-detail-info h2 {
+    margin-bottom: 10px;
+}
+
+.book-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.book-tag {
+    padding: 5px 10px;
+    border: 1px solid var(--paper-edge);
+    border-radius: 15px;
+    font-size: 13px;
+}
+
+.book-formats-section ul {
+    padding-left: 20px;
+}
+
+.book-formats-section li {
+    margin-bottom: 8px;
+}
+
+.book-label {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 10px;
+    background: var(--section-bg);
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* contact form page */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 25px;
+    background: var(--section-bg);
+    border: 1px solid var(--paper-edge);
+    border-radius: 8px;
+}
+
+.contact-form-group textarea {
+    resize: vertical;
+}
+
+.contact-submit {
+    width: fit-content;
+    border: none;
+    cursor: pointer;
+}
+
+.form-message {
+    padding: 15px;
+    background: var(--sticky-green);
+    border: 1px solid var(--paper-edge);
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* site footer */
+.footer {
+    margin-top: 48px;
+    padding: 30px 16px;
+    background: var(--footer-bg);
+    color: var(--footer-text);
+    border-top: 5px solid var(--paper-edge);
+}
+
+.footer-inner {
+    width: min(1150px, 94%);
+    margin: auto;
+    text-align: center;
+}
+
+.footer-quote {
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 19px;
+    margin: 11px 0;
+}
+
+.footer-links a {
+    color: var(--footer-text);
+}
+
+.footer-links a:hover {
+    opacity: 60%;
+}
+
+.copyright {
+    font-size: 14px;
+    opacity: 60%;
+}

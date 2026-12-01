@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<!-- Favourites -->
+
+<html lang="en">
+	<head>
+		<!-- page title -->
+		<title>Between the Lines | Favourites</title>
+
+		<!-- meta tags -->
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<meta name="author" content="Emily Mills">
+		<meta name="description" content="Explore Between the Lines' favourite fiction books.">
+		<meta name="keywords" content="favourite books, fiction, books, book catalogue">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<!-- link file to CSS files -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/themes.css">
+
+		<!-- link file to JS files -->
+		<script src="js/main.js" defer=""></script>
+		<script src="js/favourites.js" defer=""></script>
+		<script src="js/sounds.js" defer=""></script>
+
+	</head>
+
+	<body data-theme="yellow">
+
+		<!-- site header -->
+		<header class="site-header">
+			<div class="header-inner">
+
+				<!-- logo -->
+				<a class="logo" href="index.html"><span>Between<br>The Lines</span></a>
+
+				<!-- navigation links -->
+				<nav class="main-nav" id="mainNav" aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a href="catalogue.html">Catalogue</a>
+					<a href="genres.html">Genres</a>
+					<a href="recommendations.html">Recommendations</a>
+					<a class="active" href="favourites.html">Favourites</a>
+					<a href="about.html">About</a>
+				</nav>
+
+				<!-- theme selector -->
+				<div class="theme-control">
+					<label for="themeSelect">Theme</label>
+					<select id="themeSelect">
+						<option value="yellow">Warm Yellow</option>
+						<option value="academia">Dark Academia</option>
+						<option value="green">Light Green</option>
+					</select>
+				</div>
+
+			</div>
+		</header>
+
+		<!-- main section -->
+		<main>
+
+			<section class="section paper-card">
+
+				<!-- section intro -->
+				<div class="page-intro">
+					<div>
+						<span class="tiny-note">our personal collection</span>
+
+						<h1>Personal <em>Favourites.</em></h1>
+
+						<p class="section-intro">A collection of stories that hold a special place on my bookshelf. These are some of our favourite reads from the catalogue.</p>
+					</div>
+				</div>
+
+				<!-- favourite book collection -->
+				<div class="results-heading">
+					<div>
+						<span class="tiny-note">stories worth revisiting</span>
+						<h2>Favourite Books</h2>
+					</div>
+
+					<p id="bookCount" class="book-count-note">Loading books...</p>
+				</div>
+
+				<!-- books loaded from books.json file -->
+				<div class="book-grid" id="bookGrid"></div>
+
+				<!-- if no favourite books are found display message -->
+				<p id="noBooksMessage" hidden="">No favourite books have been added yet.</p>
+
+			</section>
+
+		</main>
+
+		<!-- site footer -->
+		<footer class="footer">
+			<div class="footer-inner">
+
+				<p class="footer-quote handwritten">"just one more chapter..."</p>
+
+				<!-- footer links -->
+				<div class="footer-links">
+					<a href="about.html">About</a>
+					<a href="helpWiki/wikiHelp.html">Help</a>
+					<a href="contact.html">Contact</a>
+				</div>
+
+				<p class="copyright">&copy; 2026 Between the Lines</p>
+
+			</div>
+		</footer>
+
+	</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<!-- Updating the Website -->
+
+<html lang="en">
+	<head>
+		<!-- page title -->
+		<title>Between the Lines | Updating the Website</title>
+
+		<!-- meta tags -->
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<meta name="author" content="Emily Mills">
+		<meta name="description" content="Learn how to update books, images, audio files, and content on Between the Lines.">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<!-- link file to CSS files -->
+		<link rel="stylesheet" href="../css/style.css">
+		<link rel="stylesheet" href="../css/themes.css">
+
+		<!-- link file to JS files -->
+		<script src="../js/main.js" defer=""></script>
+		<script src="../js/sounds.js" defer=""></script>
+
+	</head>
+
+	<body data-theme="yellow">
+
+		<!-- site header -->
+		<header class="site-header">
+			<div class="header-inner">
+
+				<!-- logo -->
+				<a class="logo" href="../index.html"><span>Between<br>The Lines</span></a>
+
+				<!-- navigation links -->
+				<nav class="main-nav" id="mainNav" aria-label="Main navigation">
+					<a href="../index.html">Home</a>
+					<a href="../catalogue.html">Catalogue</a>
+					<a href="../genres.html">Genres</a>
+					<a href="../recommendations.html">Recommendations</a>
+					<a href="../favourites.html">Favourites</a>
+					<a href="../about.html">About</a>
+				</nav>
+
+				<!-- theme selector -->
+				<div class="theme-control">
+					<label for="themeSelect">Theme</label>
+					<select id="themeSelect">
+						<option value="yellow">Warm Yellow</option>
+						<option value="academia">Dark Academia</option>
+						<option value="green">Light Green</option>
+					</select>
+				</div>
+
+			</div>
+		</header>
+
+		<!-- main section -->
+		<main>
+
+			<section class="section paper-card">
+
+				<!-- section introduction -->
+				<div class="section-intro">
+
+					<!-- back button -->
+					<a class="button back-button" href="wikiHelp.html">Back to Wiki</a>
+
+					<span class="tiny-note">wiki guide</span>
+
+					<h1>
+						Updating <em>the Website.</em>
+					</h1>
+
+					<p class="section-intro">Learn how to update the website's content and features.</p>
+
+				</div>
+
+				<!-- adding, editing, and removing books -->
+				<div class="section-intro">
+
+					<h2>Adding, Editing, and Removing Books</h2>
+
+					<h3>Adding a Book</h3>
+
+					<ol>
+						<li>Open <b>data/books.json</b></li>
+						<li>Copy an existing book entry formatting</li>
+						<li>Paste into the collection, separating the entry with a comma</li>
+						<li>Enter the new book's details while following the previous formatting</li>
+						<li>Save the file and refresh the website</li>
+					</ol>
+
+					<h3>Editing a Book</h3>
+
+					<ol>
+						<li>Open <b>data/books.json</b></li>
+						<li>Update the book info you want to change</li>
+						<li>Save the file and refresh the website</li>
+					</ol>
+
+					<h3>Removing a Book</h3>
+
+					<ol>
+						<li>Open <b>data/books.json</b></li>
+						<li>Delete the entire book entry</li>
+						<li>Verify the commas are in the correct locations</li>
+						<li>Save the file and refresh the website</li>
+					</ol>
+
+				</div>
+
+				<!-- updating book cover images -->
+				<div class="section-intro">
+
+					<h2>Updating Book Cover Images</h2>
+
+					<p>Book covers are stored in <b>images/covers/</b></p>
+
+					<ol>
+						<li>Add the new image to the folder</li>
+						<li>Find the book entry in <b>books.json</b></li>
+						<li>Update the cover image file path for the selected book</li>
+						<li>Save the file and refresh the website</li>
+					</ol>
+
+				</div>
+
+				<!-- updating audio files -->
+				<div class="section-intro">
+
+					<h2>Updating Audio Files</h2>
+
+					<p> Audio files are stored in the <b>audio</b> folder.
+						To replace a sound, the same filename as the original must be used.</p>
+
+					<ul>
+						<li><b>page-turn.mp3</b> — Page navigation</li>
+						<li><b>typewriter-key.mp3</b> — Form submissions</li>
+						<li><b>paper-rip.mp3</b> — Theme changes</li>
+					</ul>
+
+					<p> New sound effects must also be added to <b>js/sounds.js</b></p>
+
+				</div>
+
+				<!-- updating website text -->
+				<div class="section-intro">
+
+					<h2>Updating Website Text</h2>
+
+					<ol>
+						<li>Open the HTML file for the required page</li>
+						<li>Find and replace the selected text</li>
+						<li>Save the file and refresh the website</li>
+					</ol>
+
+				</div>
+
+				<!-- modifying themes and colours -->
+				<div class="section-intro">
+
+					<h2>Modifying Themes and Colours</h2>
+
+					<ol>
+						<li>Open <b>css/themes.css</b></li>
+						<li>Find the theme you want to change</li>
+						<li>Update the colour variables</li>
+						<li>Save the file and refresh the website</li>
+					</ol>
+
+				</div>
+
+				<!-- updating JavaScript features and APIs -->
+				<div class="section-intro">
+
+					<h2>Updating JavaScript Features and APIs</h2>
+
+					<p> JavaScript files are stored in the <b>js/</b> folder.
+						They control the interactive features on the website.</p>
+
+					<ol>
+						<li>Open the JavaScript file for the feature</li>
+						<li>Make the required changes</li>
+						<li>Save the file and refresh the website</li>
+					</ol>
+
+					<p> APIs are located in the <b>api_words.html</b> and <b>api_quotes.html</b> files.</p>
+
+				</div>
+
+			</section>
+
+		</main>
+
+		<!-- site footer -->
+		<footer class="footer">
+			<div class="footer-inner">
+
+				<p class="footer-quote handwritten">"just one more chapter..."</p>
+
+				<!-- footer links -->
+				<div class="footer-links">
+					<a href="../about.html">About</a>
+					<a href="wikiHelp.html">Help</a>
+					<a href="../contact.html">Contact</a>
+				</div>
+
+				<p class="copyright">&copy; 2026 Between the Lines</p>
+
+			</div>
+		</footer>
+
+	</body>
+</html>

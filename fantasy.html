@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<!-- genre - fantasy -->
+
+<html lang="en">
+
+    <head>
+        <!-- page title -->
+        <title>Between the Lines | Fantasy</title>
+
+        <!-- meta tags -->
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <meta name="author" content="Emily Mills">
+        <meta name="description" content="Between the Lines fantasy fiction.">
+        <meta name="keywords" content="fantasy, books, fiction, magic">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- link file to CSS files -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/themes.css">
+
+        <!-- link file to JS files -->
+        <script src="js/main.js" defer></script>
+        <script src="js/genre.js" defer></script>
+        <script src="js/sounds.js" defer></script>
+
+    </head>
+
+    <body data-theme="yellow">
+
+        <!-- site header -->
+        <header class="site-header">
+            <div class="header-inner">
+
+                <!-- logo -->
+                <a class="logo" href="index.html">
+                    <span>Between<br>The Lines</span>
+                </a>
+
+                <!-- navigation links -->
+                <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                    <a href="index.html">Home</a>
+                    <a href="catalogue.html">Catalogue</a>
+                    <a class="active" href="genres.html">Genres</a>
+                    <a href="recommendations.html">Recommendations</a>
+                    <a href="favourites.html">Favourites</a>
+                    <a href="about.html">About</a>
+                </nav>
+
+                <!-- theme selector -->
+                <div class="theme-control">
+                    <label for="themeSelect">Theme</label>
+                    <select id="themeSelect">
+                        <option value="yellow">Warm Yellow</option>
+                        <option value="academia">Dark Academia</option>
+                        <option value="green">Light Green</option>
+                    </select>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- main section -->
+        <main>
+
+            <section class="section paper-card">
+
+                <!-- section intro -->
+                <div class="section-intro">
+
+                    <!-- back button -->
+                    <a class="button back-button" href="genres.html">Back to Genres</a>
+
+                    <span class="tiny-note">somewhere beyond the ordinary</span>
+
+                    <h1>Fantasy <em>Fiction.</em></h1>
+
+                    <p class="section-intro">
+                        Step into magical worlds filled with mythical creatures,
+                        supernatural abilities, adventures, unusual settings,
+                        and extraordinary possibilities.
+                    </p>
+                </div>
+
+                <!-- list books from genre -->
+                <div class="results-heading">
+                    <div>
+                        <span class="tiny-note">discover another world</span>
+                        <h2>Fantasy Books</h2>
+                    </div>
+
+                    <p id="bookCount" class="book-count-note">Books are loading...</p>
+                </div>
+
+                <!-- books loaded from books.json file -->
+                <div class="book-grid" id="bookGrid"></div>
+
+                <!-- if no books are found write message -->
+                <p id="noBooksMessage" hidden>No books found in this genre.</p>
+
+            </section>
+
+        </main>
+
+        <!-- site footer -->
+        <footer class="footer">
+            <div class="footer-inner">
+
+                <p class="footer-quote handwritten">"just one more chapter..."</p>
+
+                <!-- footer links -->
+                <div class="footer-links">
+                    <a href="about.html">About</a>
+                    <a href="helpWiki/wikiHelp.html">Help</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+                <p class="copyright">&copy; 2026 Between the Lines</p>
+
+            </div>
+        </footer>
+
+    </body>
+</html>

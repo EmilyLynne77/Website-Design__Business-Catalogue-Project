@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<!-- catalogue page -->
+
+<html lang="en">
+	<head>
+		<!-- page title -->
+		<title>Between the Lines | Catalogue</title>
+
+		<!-- meta tags -->
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+		<meta name="author" content="Emily Mills">
+		<meta name="description" content="Browse the Between the Lines catalogue and discover fiction across different genres.">
+		<meta name="keywords" content=" books, fiction, romance books, book catalogue, book recommendations">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<!-- link file to CSS files -->
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/themes.css">
+
+		<!-- link file to JS files -->
+		<script src="js/main.js" defer=""></script>
+		<script src="js/catalogue.js" defer=""></script>
+		<script src="js/sounds.js" defer=""></script>
+
+	</head>
+
+	<body data-theme="yellow">
+
+		<!-- site header -->
+		<header class="site-header">
+			<div class="header-inner">
+
+				<!-- logo -->
+				<a class="logo" href="index.html"><span>Between<br>The Lines</span></a>
+
+				<!-- navigation links -->
+				<nav class="main-nav" id="mainNav" aria-label="Main navigation">
+					<a href="index.html">Home</a>
+					<a class="active" href="catalogue.html">Catalogue</a>
+					<a href="genres.html">Genres</a>
+					<a href="recommendations.html">Recommendations</a>
+					<a href="favourites.html">Favourites</a>
+					<a href="about.html">About</a>
+				</nav>
+
+				<!-- theme selector -->
+				<div class="theme-control">
+					<label for="themeSelect">Theme</label>
+					<select id="themeSelect">
+						<option value="yellow">Warm Yellow</option>
+						<option value="academia">Dark Academia</option>
+						<option value="green">Light Green</option>
+					</select>
+				</div>
+
+			</div>
+		</header>
+
+
+		<!-- main section -->
+		<main>
+			<section class="section paper-card">
+
+				<!-- section intro -->
+				<div class="page-intro">
+					<div>
+						<span class="tiny-note">a shelf full of stories</span>
+						<h1>Find your next <em>favourite.</em></h1>
+						<p class="section-intro">A collection of stories, characters, and worlds worth getting lost in.
+												Browse the shelves and find something that speaks to you.</p>
+
+						<!-- catalogue help page -->
+						<a class="button back-button" href="helpWiki/wikiBrowse.html">How to Browse the Catalogue</a>
+					</div>
+				</div>
+
+				<!-- search, filter, and sort books -->
+				<div class="catalogue-filtering">
+					<div class="search-filter">
+						<label for="bookSearch">Find a book</label>
+						<input type="text" id="bookSearch" placeholder="Search by title or author...">
+					</div>
+
+					<div class="filter-control">
+						<label for="genreFilter">Browse by genre</label>
+						<select id="genreFilter">
+							<option value="all">All Genres</option>
+							<option value="contemporary">Contemporary</option>
+							<option value="fantasy">Fantasy</option>
+							<option value="historical">Historical</option>
+							<option value="sports">Sports</option>
+						</select>
+					</div>
+
+					<div class="sort-filter">
+						<label for="sortBooks">Arrange by</label>
+						<select id="sortBooks">
+							<option value="title">Title (A–Z)</option>
+							<option value="rating">Highest Rated</option>
+							<option value="year">Publication Year</option>
+						</select>
+					</div>
+
+					<!-- reset filters -->
+					<button class="button" id="clearFilters" type="button">Reset Filters</button>
+				</div>
+
+				<!-- catalogue results -->
+				<div class="results-heading">
+					<div>
+						<span class="tiny-note">your next chapter starts here</span>
+						<h2>Explore the Collection</h2>
+					</div>
+
+					<p class="book-count-note" id="bookCount">Loading books...</p>
+				</div>
+
+				<!-- books loaded from books.json file here -->
+				<div class="book-grid" id="bookGrid"></div>
+
+				<!-- if no books are found display message -->
+				<p id="noBooksMessage" hidden="">No books found with those filters.</p>
+
+
+				<!-- book recommendation -->
+				<section>
+
+					<!-- section intro -->
+					<div class="section-heading">
+						<div>
+							<br>
+							<span class="tiny-note">suggest a new chapter</span>
+							<h2>Recommend a Book</h2>
+						</div>
+					</div>
+
+					<p class="section-intro">Have a book you'd love to see in our collection? Give your recommendation!</p>
+
+					<!-- book recommendation form -->
+					<form id="bookRecommendationForm" class="contact-form">
+
+						<!-- book title -->
+						<div class="contact-form-group">
+							<label for="recommendedTitle">Book Title</label>
+							<input
+								type="text"
+								id="recommendedTitle"
+								name="bookTitle"
+								placeholder="Enter the book title"
+								required="">
+							</div>
+
+						<!-- author -->
+						<div class="contact-form-group">
+							<label for="recommendedAuthor">Author</label>
+							<input
+								type="text"
+								id="recommendedAuthor"
+								name="author"
+								placeholder="Enter the author's name"
+								required="">
+							</div>
+
+						<!-- genre -->
+						<div class="contact-form-group">
+							<label for="recommendedGenre">Genre</label>
+							<select id="recommendedGenre" name="genre" required="">
+								<option value="">Choose a genre</option>
+								<option value="contemporary">Contemporary</option>
+								<option value="fantasy">Fantasy</option>
+								<option value="historical">Historical</option>
+								<option value="sports">Sports</option>
+								<option value="other">Other</option>
+							</select>
+						</div>
+
+						<!-- reason for recommendation -->
+						<div class="contact-form-group">
+							<label for="recommendationReason">Why do you recommend this book? (optional)</label>
+							<textarea
+								id="recommendationReason"
+								name="reason"
+								rows="4"
+								placeholder="Why this book belongs on our site..."></textarea>
+						</div>
+
+						<!-- submit recommendation -->
+						<button type="submit" class="button contact-submit">Submit Recommendation</button>
+
+						<!-- confirmation message -->
+						<p id="recommendationMessage" class="form-message" hidden="">Thank you for your recommendation!</p>
+
+					</form>
+				</section>
+
+			</section>
+		</main>
+
+
+		<!-- site footer -->
+		<footer class="footer">
+			<div class="footer-inner">
+
+				<p class="footer-quote handwritten">"just one more chapter..."</p>
+
+				<!-- footer links -->
+				<div class="footer-links">
+					<a href="about.html">About</a>
+					<a href="helpWiki/wikiHelp.html">Help</a>
+					<a href="contact.html">Contact</a>
+				</div>
+
+				<p class="copyright">&copy; 2026 Between the Lines</p>
+			</div>
+		</footer>
+
+	</body>
+</html>
